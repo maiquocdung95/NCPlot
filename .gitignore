@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# IDE
+.vs/
+.vscode/settings.json
+
+# NCPlot user data
+ncplot_config.json
+debug_arc.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Distribution
+*.vsix
+dist/
+build/

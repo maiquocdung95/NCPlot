@@ -1,0 +1,3 @@
+# NCPlot - G-code CNC Lathe Toolpath Plotter & Editor
+# Tkinter is built into Python, no external dependencies required.
+# Future: add numpy for arc calculations if needed
