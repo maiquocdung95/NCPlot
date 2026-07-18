@@ -11,6 +11,9 @@ __pycache__/
 ncplot_config.json
 debug_arc.log
 
+# Internal documentation (not for public repo)
+docs/
+
 # OS
 .DS_Store
 Thumbs.db
