@@ -7,8 +7,6 @@
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)]()
 
----
-
 <p align="center">
   <b>English</b> | <a href="#tiếng-việt">Tiếng Việt</a> | <a href="#日本語">日本語</a>
 </p>
@@ -195,6 +193,3 @@ python main.py
 
 ---
 
-<p align="center">
-  Made with ❤️ for CNC machinists
-</p>
