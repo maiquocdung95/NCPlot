@@ -126,6 +126,8 @@ MIT — see [LICENSE](LICENSE)
 
 **NCPlot** là ứng dụng desktop Python dùng để đọc, hiển thị và chỉnh sửa chương trình G-code tiện CNC. Ứng dụng vẽ đường chạy dao 2D trên mặt phẳng XZ, hỗ trợ mô phỏng, chỉnh sửa trực tiếp trên đồ thị và đồng bộ ngược với mã G-code.
 
+Phần mềm xuất phát từ nhu cầu thực tế khi xuất chương trình tiện bằng Fusion 360 — các chiến lược chạy dao có sẵn chưa đáp ứng đủ yêu cầu thực tế, cần có thêm một bước chỉnh sửa đường chạy dao hậu CAM (post-post-CAM). Mình phát triển phần mềm này để phục vụ việc tùy chỉnh đường chạy dao dễ dàng và chính xác hơn. Hiện tại phần mềm đã hoàn thành phần khung với các chức năng cơ bản, mình sẽ cập nhật thêm những tính năng mới cần thiết ở các phiên bản sau.
+
 #### ✨ Tính năng chính
 - 📖 Đọc và phân tích G-code (G00-G04, G90/G91)
 - 🎨 Hiển thị đường chạy dao 2D với zoom, pan, flip trục
@@ -172,6 +174,8 @@ python main.py samples/test.nc
 ### NCPlot — CNC旋盤ツールパスプロッタ＆エディタ
 
 **NCPlot**は、CNC旋盤のGコードプログラムを読み込み、2Dツールパスを表示・編集するPythonデスクトップアプリケーションです。XZ平面でツールパスをプロットし、シミュレーション、グラフ上での直接編集、Gコードへの逆同期をサポートします。
+
+本ソフトウェアは、Fusion 360から旋盤プログラムを出力する際の現場のニーズから生まれました。組み込みのツールパス戦略では実際の要件を十分に満たせず、ポストCAM後の編集ステップが必要でした。ツールパスのカスタマイズをより簡単かつ正確にするために開発しました。現在、基本機能を備えたコアフレームワークが完成しており、今後のリリースでさらに機能を追加していく予定です。
 
 #### ✨ 主な機能
 - 📖 Gコードパーサー（G00-G04、G90/G91対応）
