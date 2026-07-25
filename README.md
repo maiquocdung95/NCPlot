@@ -221,7 +221,7 @@ python main.py samples/test.nc
 
 I specialize in CAD/CAM/CNC application development. If you need custom features or extensions for NCPlot, feel free to reach out!
 
-📧 **Email:** maiwuocdung95@gmail.com  
+📧 **Email:** maiquocdung95@gmail.com  
 🔗 **GitHub:** [maiquocdung95](https://github.com/maiquocdung95)
 
 ---
@@ -229,7 +229,7 @@ I specialize in CAD/CAM/CNC application development. If you need custom features
 ### 🇻🇳 Liên hệ
 
 Mình chuyên CAD/CAM/CNC, nếu bạn cần mở rộng tính năng theo yêu cầu hãy liên hệ với mình qua:  
-📧 **Email:** maiwuocdung95@gmail.com  
+📧 **Email:** maiquocdung95@gmail.com  
 🔗 **GitHub:** [maiquocdung95](https://github.com/maiquocdung95)
 
 ---
@@ -237,7 +237,7 @@ Mình chuyên CAD/CAM/CNC, nếu bạn cần mở rộng tính năng theo yêu c
 ### 🇯🇵 お問い合わせ
 
 CAD/CAM/CNCアプリケーション開発を専門としています。NCPlotの機能拡張やカスタマイズが必要な場合は、お気軽にご連絡ください。  
-📧 **Email:** maiwuocdung95@gmail.com  
+📧 **Email:** maiquocdung95@gmail.com  
 🔗 **GitHub:** [maiquocdung95](https://github.com/maiquocdung95)
 
 ---
